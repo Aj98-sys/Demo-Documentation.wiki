@@ -12,7 +12,7 @@ This headline may seem exciting but is a classic example of sensationalism. It u
 # Practical Steps to Spot Fake News
 1. Check the Source
 
-A viral story claimed, NASA confirms Earth will go dark for six days due to a solar storm." The website, [www.nasaofficialnews.com](http://www.nasaofficialnews.com/), seemed real but wasn’t linked to NASA and had no credible references. Always verify the website's domain and credibility.
+A viral story claimed, NASA confirms Earth will go dark for six days due to a solar storm. The website, [www.nasaofficialnews.com](http://www.nasaofficialnews.com/), seemed real but wasn’t linked to NASA and had no credible references. Always verify the website's domain and credibility.
 
 2. Evaluate the Headline
 
