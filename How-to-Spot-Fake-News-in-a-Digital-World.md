@@ -16,7 +16,7 @@ A viral story claimed, NASA confirms Earth will go dark for six days due to a so
 
 2. Evaluate the Headline
 
-Headlines like, "This Secret Vitamin Will Make You Live to 150!" are often fake. If it seems too good to be true, it probably is. Read the article instead of trusting the headline.
+Headlines like, This Secret Vitamin Will Make You Live to 150!" are often fake. If it seems too good to be true, it probably is. Read the article instead of trusting the headline.
 
 3. Check for Supporting Sources
 
