@@ -1,17 +1,17 @@
-1. Introduction
+# Introduction
 
 Welcome to ImageView, your ultimate tool for viewing and organizing images with ease. Whether you're browsing through your photo library, managing images, or editing them, this app is designed to offer a seamless and intuitive experience. This user guide will assist you in getting started and guide you through its core features.
 
-2. Getting Started
+# Getting Started
 
-2.1 Installation
+## Installation
 To install ImageView, follow these steps:
 
 1. Open the **App Store** (iOS) or **Google Play Store** (Android) on your device.
 2. Search for **ImageView**.
 3. Tap **Install** and wait for the download to complete.
 
-2.2 Creating an Account
+## Creating an Account
 To create an account:
 
 1. Open **ImageView**.
@@ -19,16 +19,17 @@ To create an account:
 3. Enter your **Name**, **Email**, and **Password**.
 4. Tap **Create Account** to finish.
 
-2.3 Logging In
+## Logging In
 
 To log in:
 1. Open **ImageView**.
 2. Enter your **Email** and **Password**.
 3. Tap **Login** to access your account.
 
-3. Key Features
+# Key Features
 
-3.1 Dashboard
+## Dashboard
+
 The Dashboard offers an overview of your images and albums. It includes the following sections:
 
 1. **Recent Images**: View your recently opened or uploaded images.
@@ -38,7 +39,7 @@ The Dashboard offers an overview of your images and albums. It includes the foll
 
 ![imageview-application-dashboard](https://github.com/user-attachments/assets/51601834-a7fa-480e-ac2f-2563975736b7)
 
-3.2 Viewing Images
+##  Viewing Images
 
 To view an image:
 1. Launch the app and navigate to your **Images section**.
@@ -46,7 +47,7 @@ To view an image:
 3. Use pinch-to-zoom or the on-screen zoom buttons to enlarge or reduce the image.
 4. Tap the **arrow **buttons to scroll through the images in the current folder or album.
 
-3.3 Image Editing
+## Image Editing
 
 To edit an image:
 1. Select the **image** you want to edit.
@@ -54,9 +55,9 @@ To edit an image:
 3. Use tools like crop, rotate, adjust brightness, and apply filters.
 4. Once done, tap **Save** to store the changes or Cancel to revert.
 
-4. Settings and Customization
+# Settings and Customization
 
-4.1 Profile Settings
+##  Profile Settings
 
 To update your profile information:
 1. Tap on the **Settings** icon in the top-right corner.
@@ -64,23 +65,23 @@ To update your profile information:
 3. Edit your **name**, **email**, and **profile** picture as needed.
 4. Tap **Save** Changes.
 
-4.2 Privacy Settings
+##  Privacy Settings
 
 Adjust your privacy settings:
 1. In Settings, select **Privacy**.
 2. Choose from the available privacy levels (e.g., Public, Private, or Restricted).
 3. Save your preferences to ensure your images are visible only to those you want.
 
-4.3 Notification Preferences
+## Notification Preferences
 
 Manage notifications:
 1. Go to **Settings** and click on **Notifications**.
 2. Toggle the options to receive updates like new **uploads**, **comments**, or **app updates**.
 3. Enable or disable notifications according to your preference.
 
-5. Troubleshooting
+# Troubleshooting
 
-5.1 Forgot Password
+## Forgot Password
 
 If you forget your password:
 1. Tap on **Forgot Password** on the login screen.
